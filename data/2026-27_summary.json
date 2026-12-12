@@ -4913,8 +4913,8 @@
       "reg_terry_per_game": 0.0
     },
     {
-      "player_id": 1631127,
-      "player_name": "Harrison Ingram",
+      "player_id": 1641723,
+      "player_name": "Kobe Bufkin",
       "team": "UTA",
       "games": 1,
       "playoff_games": 0,
@@ -4925,8 +4925,8 @@
       "reg_terry_per_game": 0.7
     },
     {
-      "player_id": 1641723,
-      "player_name": "Kobe Bufkin",
+      "player_id": 1631127,
+      "player_name": "Harrison Ingram",
       "team": "UTA",
       "games": 1,
       "playoff_games": 0,
@@ -5160,11 +5160,11 @@
       "team": "WAS",
       "games": 21,
       "playoff_games": 0,
-      "total_terry": 573.6,
+      "total_terry": 571.1,
       "reg_games": 21,
-      "reg_total_terry": 573.6,
-      "terry_per_game": 27.3,
-      "reg_terry_per_game": 27.3
+      "reg_total_terry": 571.1,
+      "terry_per_game": 27.2,
+      "reg_terry_per_game": 27.2
     },
     {
       "player_id": 1642285,
@@ -6316,11 +6316,11 @@
       "team": "WAS",
       "games": 21,
       "playoff_games": 0,
-      "total_terry": 573.6,
+      "total_terry": 571.1,
       "reg_games": 21,
-      "reg_total_terry": 573.6,
-      "terry_per_game": 27.3,
-      "reg_terry_per_game": 27.3
+      "reg_total_terry": 571.1,
+      "terry_per_game": 27.2,
+      "reg_terry_per_game": 27.2
     },
     {
       "player_id": 1630700,
