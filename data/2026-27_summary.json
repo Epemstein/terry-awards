@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "total_nights": 59,
+  "total_nights": 60,
   "terry_leaderboard": [
     {
       "player": "Yaxel Lendeborg",
@@ -597,6 +597,23 @@
       "worst_score": -24.4,
       "total_offense_terry": -24.4,
       "avg_offense_terry": -24.4
+    },
+    {
+      "player": "RJ Barrett",
+      "count": 1,
+      "playoff_count": 0,
+      "dates": [
+        {
+          "date": "2026-12-22",
+          "is_playoff": false,
+          "terry_score": -23.9
+        }
+      ],
+      "player_id": 1629628,
+      "team": "TOR",
+      "worst_score": -23.9,
+      "total_offense_terry": -23.9,
+      "avg_offense_terry": -23.9
     },
     {
       "player": "Corey Kispert",
@@ -1609,6 +1626,23 @@
       "avg_offense_terry": 52.3
     },
     {
+      "player": "Brandin Podziemski",
+      "count": 1,
+      "playoff_count": 0,
+      "dates": [
+        {
+          "date": "2026-12-22",
+          "is_playoff": false,
+          "terry_score": 50.8
+        }
+      ],
+      "player_id": 1641764,
+      "team": "GSW",
+      "best_score": 50.8,
+      "total_offense_terry": 50.8,
+      "avg_offense_terry": 50.8
+    },
+    {
       "player": "Pascal Siakam",
       "count": 1,
       "playoff_count": 0,
@@ -1770,6 +1804,35 @@
     "terry_score": 92.0
   },
   "terry_history": [
+    {
+      "date": "2026-12-22",
+      "is_playoff": false,
+      "player_name": "RJ Barrett",
+      "player_id": 1629628,
+      "team": "TOR",
+      "opp": "WAS",
+      "home_away": "@",
+      "won": false,
+      "min": 32.9,
+      "pts": 9,
+      "reb": 5,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 4,
+      "pf": 5,
+      "fgm": 4,
+      "fga": 16,
+      "fg3m": 1,
+      "fg3a": 3,
+      "ftm": 0,
+      "fta": 0,
+      "plus_minus": -21.0,
+      "on_off": -14.0,
+      "team_score": 102,
+      "opp_score": 109,
+      "terry_score": -23.9
+    },
     {
       "date": "2026-12-21",
       "is_playoff": false,
@@ -3483,6 +3546,35 @@
     }
   ],
   "jokic_history": [
+    {
+      "date": "2026-12-22",
+      "is_playoff": false,
+      "player_name": "Brandin Podziemski",
+      "player_id": 1641764,
+      "team": "GSW",
+      "opp": "DAL",
+      "home_away": "vs",
+      "won": false,
+      "min": 32.9,
+      "pts": 29,
+      "reb": 4,
+      "ast": 11,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1,
+      "fgm": 9,
+      "fga": 14,
+      "fg3m": 7,
+      "fg3a": 9,
+      "ftm": 4,
+      "fta": 5,
+      "plus_minus": -5.0,
+      "on_off": 5.0,
+      "team_score": 118,
+      "opp_score": 128,
+      "terry_score": 50.8
+    },
     {
       "date": "2026-12-21",
       "is_playoff": false,
@@ -5214,11 +5306,11 @@
       "team": "SAC",
       "games": 11,
       "playoff_games": 0,
-      "total_terry": -47.2,
+      "total_terry": -49.2,
       "reg_games": 11,
-      "reg_total_terry": -47.2,
-      "terry_per_game": -4.3,
-      "reg_terry_per_game": -4.3
+      "reg_total_terry": -49.2,
+      "terry_per_game": -4.5,
+      "reg_terry_per_game": -4.5
     },
     {
       "player_id": 1642284,
@@ -5293,16 +5385,16 @@
       "reg_terry_per_game": -1.5
     },
     {
-      "player_id": 1642927,
-      "player_name": "Nate Bittle",
-      "team": "TOR",
-      "games": 5,
+      "player_id": 1642848,
+      "player_name": "Tre Johnson",
+      "team": "WAS",
+      "games": 27,
       "playoff_games": 0,
-      "total_terry": -18.0,
-      "reg_games": 5,
-      "reg_total_terry": -18.0,
-      "terry_per_game": -3.6,
-      "reg_terry_per_game": -3.6
+      "total_terry": -17.4,
+      "reg_games": 27,
+      "reg_total_terry": -17.4,
+      "terry_per_game": -0.6,
+      "reg_terry_per_game": -0.6
     },
     {
       "player_id": 1643555,
@@ -5365,18 +5457,6 @@
       "reg_terry_per_game": -1.3
     },
     {
-      "player_id": 1642260,
-      "player_name": "Nikola Topi\u0107",
-      "team": "OKC",
-      "games": 8,
-      "playoff_games": 0,
-      "total_terry": -10.6,
-      "reg_games": 8,
-      "reg_total_terry": -10.6,
-      "terry_per_game": -1.3,
-      "reg_terry_per_game": -1.3
-    },
-    {
       "player_id": 1631126,
       "player_name": "Caleb Love",
       "team": "PHI",
@@ -5385,6 +5465,18 @@
       "total_terry": -10.3,
       "reg_games": 6,
       "reg_total_terry": -10.3,
+      "terry_per_game": -1.7,
+      "reg_terry_per_game": -1.7
+    },
+    {
+      "player_id": 1642927,
+      "player_name": "Nate Bittle",
+      "team": "TOR",
+      "games": 6,
+      "playoff_games": 0,
+      "total_terry": -9.9,
+      "reg_games": 6,
+      "reg_total_terry": -9.9,
       "terry_per_game": -1.7,
       "reg_terry_per_game": -1.7
     },
@@ -5423,18 +5515,6 @@
       "reg_total_terry": -5.8,
       "terry_per_game": -0.8,
       "reg_terry_per_game": -0.8
-    },
-    {
-      "player_id": 1642848,
-      "player_name": "Tre Johnson",
-      "team": "WAS",
-      "games": 26,
-      "playoff_games": 0,
-      "total_terry": -5.6,
-      "reg_games": 26,
-      "reg_total_terry": -5.6,
-      "terry_per_game": -0.2,
-      "reg_terry_per_game": -0.2
     },
     {
       "player_id": 1643621,
@@ -5577,6 +5657,18 @@
       "total_terry": -1.1,
       "reg_games": 11,
       "reg_total_terry": -1.1,
+      "terry_per_game": -0.1,
+      "reg_terry_per_game": -0.1
+    },
+    {
+      "player_id": 1642260,
+      "player_name": "Nikola Topi\u0107",
+      "team": "OKC",
+      "games": 9,
+      "playoff_games": 0,
+      "total_terry": -0.7,
+      "reg_games": 9,
+      "reg_total_terry": -0.7,
       "terry_per_game": -0.1,
       "reg_terry_per_game": -0.1
     },
@@ -5874,13 +5966,13 @@
       "player_id": 1642843,
       "player_name": "Cooper Flagg",
       "team": "DAL",
-      "games": 26,
+      "games": 27,
       "playoff_games": 0,
-      "total_terry": 781.5,
-      "reg_games": 26,
-      "reg_total_terry": 781.5,
-      "terry_per_game": 30.1,
-      "reg_terry_per_game": 30.1
+      "total_terry": 818.8,
+      "reg_games": 27,
+      "reg_total_terry": 818.8,
+      "terry_per_game": 30.3,
+      "reg_terry_per_game": 30.3
     },
     {
       "player_id": 1628389,
@@ -5931,6 +6023,18 @@
       "reg_terry_per_game": 24.5
     },
     {
+      "player_id": 1641709,
+      "player_name": "Ausar Thompson",
+      "team": "DET",
+      "games": 28,
+      "playoff_games": 0,
+      "total_terry": 728.5,
+      "reg_games": 28,
+      "reg_total_terry": 728.5,
+      "terry_per_game": 26.0,
+      "reg_terry_per_game": 26.0
+    },
+    {
       "player_id": 1628369,
       "player_name": "Jayson Tatum",
       "team": "BOS",
@@ -5939,6 +6043,18 @@
       "total_terry": 711.7,
       "reg_games": 26,
       "reg_total_terry": 711.7,
+      "terry_per_game": 27.4,
+      "reg_terry_per_game": 27.4
+    },
+    {
+      "player_id": 203076,
+      "player_name": "Anthony Davis",
+      "team": "WAS",
+      "games": 26,
+      "playoff_games": 0,
+      "total_terry": 711.3,
+      "reg_games": 26,
+      "reg_total_terry": 711.3,
       "terry_per_game": 27.4,
       "reg_terry_per_game": 27.4
     },
@@ -5955,18 +6071,6 @@
       "reg_terry_per_game": 28.6
     },
     {
-      "player_id": 1641709,
-      "player_name": "Ausar Thompson",
-      "team": "DET",
-      "games": 27,
-      "playoff_games": 0,
-      "total_terry": 679.0,
-      "reg_games": 27,
-      "reg_total_terry": 679.0,
-      "terry_per_game": 25.1,
-      "reg_terry_per_game": 25.1
-    },
-    {
       "player_id": 1642285,
       "player_name": "Cam Spencer",
       "team": "MEM",
@@ -5979,28 +6083,16 @@
       "reg_terry_per_game": 21.6
     },
     {
-      "player_id": 203076,
-      "player_name": "Anthony Davis",
-      "team": "WAS",
-      "games": 25,
-      "playoff_games": 0,
-      "total_terry": 664.7,
-      "reg_games": 25,
-      "reg_total_terry": 664.7,
-      "terry_per_game": 26.6,
-      "reg_terry_per_game": 26.6
-    },
-    {
       "player_id": 1628392,
       "player_name": "Isaiah Hartenstein",
       "team": "OKC",
-      "games": 26,
+      "games": 27,
       "playoff_games": 0,
-      "total_terry": 648.6,
-      "reg_games": 26,
-      "reg_total_terry": 648.6,
-      "terry_per_game": 24.9,
-      "reg_terry_per_game": 24.9
+      "total_terry": 661.8,
+      "reg_games": 27,
+      "reg_total_terry": 661.8,
+      "terry_per_game": 24.5,
+      "reg_terry_per_game": 24.5
     },
     {
       "player_id": 1642907,
@@ -6078,13 +6170,13 @@
       "player_id": 1628983,
       "player_name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "games": 27,
+      "games": 28,
       "playoff_games": 0,
-      "total_terry": 599.3,
-      "reg_games": 27,
-      "reg_total_terry": 599.3,
-      "terry_per_game": 22.2,
-      "reg_terry_per_game": 22.2
+      "total_terry": 597.6,
+      "reg_games": 28,
+      "reg_total_terry": 597.6,
+      "terry_per_game": 21.3,
+      "reg_terry_per_game": 21.3
     },
     {
       "player_id": 1631095,
@@ -6231,6 +6323,18 @@
       "reg_terry_per_game": 18.8
     },
     {
+      "player_id": 1629655,
+      "player_name": "Daniel Gafford",
+      "team": "DAL",
+      "games": 28,
+      "playoff_games": 0,
+      "total_terry": 522.6,
+      "reg_games": 28,
+      "reg_total_terry": 522.6,
+      "terry_per_game": 18.7,
+      "reg_terry_per_game": 18.7
+    },
+    {
       "player_id": 1628401,
       "player_name": "Derrick White",
       "team": "BOS",
@@ -6303,6 +6407,18 @@
       "reg_terry_per_game": 20.7
     },
     {
+      "player_id": 1630193,
+      "player_name": "Immanuel Quickley",
+      "team": "TOR",
+      "games": 26,
+      "playoff_games": 0,
+      "total_terry": 496.0,
+      "reg_games": 26,
+      "reg_total_terry": 496.0,
+      "terry_per_game": 19.1,
+      "reg_terry_per_game": 19.1
+    },
+    {
       "player_id": 1630178,
       "player_name": "Tyrese Maxey",
       "team": "PHI",
@@ -6325,18 +6441,6 @@
       "reg_total_terry": 485.2,
       "terry_per_game": 19.4,
       "reg_terry_per_game": 19.4
-    },
-    {
-      "player_id": 1629655,
-      "player_name": "Daniel Gafford",
-      "team": "DAL",
-      "games": 27,
-      "playoff_games": 0,
-      "total_terry": 480.0,
-      "reg_games": 27,
-      "reg_total_terry": 480.0,
-      "terry_per_game": 17.8,
-      "reg_terry_per_game": 17.8
     },
     {
       "player_id": 201939,
@@ -6385,18 +6489,6 @@
       "reg_total_terry": 469.2,
       "terry_per_game": 23.5,
       "reg_terry_per_game": 23.5
-    },
-    {
-      "player_id": 203954,
-      "player_name": "Joel Embiid",
-      "team": "PHI",
-      "games": 21,
-      "playoff_games": 0,
-      "total_terry": 465.1,
-      "reg_games": 21,
-      "reg_total_terry": 465.1,
-      "terry_per_game": 22.1,
-      "reg_terry_per_game": 22.1
     }
   ],
   "per_game_worst": [
@@ -6406,11 +6498,11 @@
       "team": "SAC",
       "games": 11,
       "playoff_games": 0,
-      "total_terry": -47.2,
+      "total_terry": -49.2,
       "reg_games": 11,
-      "reg_total_terry": -47.2,
-      "terry_per_game": -4.3,
-      "reg_terry_per_game": -4.3
+      "reg_total_terry": -49.2,
+      "terry_per_game": -4.5,
+      "reg_terry_per_game": -4.5
     },
     {
       "player_id": 1642284,
@@ -6435,18 +6527,6 @@
       "reg_total_terry": -28.4,
       "terry_per_game": -4.1,
       "reg_terry_per_game": -4.1
-    },
-    {
-      "player_id": 1642927,
-      "player_name": "Nate Bittle",
-      "team": "TOR",
-      "games": 5,
-      "playoff_games": 0,
-      "total_terry": -18.0,
-      "reg_games": 5,
-      "reg_total_terry": -18.0,
-      "terry_per_game": -3.6,
-      "reg_terry_per_game": -3.6
     },
     {
       "player_id": 1643567,
@@ -6483,6 +6563,18 @@
       "reg_total_terry": -37.7,
       "terry_per_game": -2.0,
       "reg_terry_per_game": -2.0
+    },
+    {
+      "player_id": 1642927,
+      "player_name": "Nate Bittle",
+      "team": "TOR",
+      "games": 6,
+      "playoff_games": 0,
+      "total_terry": -9.9,
+      "reg_games": 6,
+      "reg_total_terry": -9.9,
+      "terry_per_game": -1.7,
+      "reg_terry_per_game": -1.7
     },
     {
       "player_id": 1631126,
@@ -6557,18 +6649,6 @@
       "reg_terry_per_game": -1.3
     },
     {
-      "player_id": 1642260,
-      "player_name": "Nikola Topi\u0107",
-      "team": "OKC",
-      "games": 8,
-      "playoff_games": 0,
-      "total_terry": -10.6,
-      "reg_games": 8,
-      "reg_total_terry": -10.6,
-      "terry_per_game": -1.3,
-      "reg_terry_per_game": -1.3
-    },
-    {
       "player_id": 1643052,
       "player_name": "Chaney Johnson",
       "team": "BKN",
@@ -6591,6 +6671,18 @@
       "reg_total_terry": -5.8,
       "terry_per_game": -0.8,
       "reg_terry_per_game": -0.8
+    },
+    {
+      "player_id": 1642848,
+      "player_name": "Tre Johnson",
+      "team": "WAS",
+      "games": 27,
+      "playoff_games": 0,
+      "total_terry": -17.4,
+      "reg_games": 27,
+      "reg_total_terry": -17.4,
+      "terry_per_game": -0.6,
+      "reg_terry_per_game": -0.6
     },
     {
       "player_id": 1629018,
@@ -6629,18 +6721,6 @@
       "reg_terry_per_game": -0.3
     },
     {
-      "player_id": 1642848,
-      "player_name": "Tre Johnson",
-      "team": "WAS",
-      "games": 26,
-      "playoff_games": 0,
-      "total_terry": -5.6,
-      "reg_games": 26,
-      "reg_total_terry": -5.6,
-      "terry_per_game": -0.2,
-      "reg_terry_per_game": -0.2
-    },
-    {
       "player_id": 1631169,
       "player_name": "Josh Minott",
       "team": "BKN",
@@ -6663,6 +6743,18 @@
       "reg_total_terry": -1.3,
       "terry_per_game": -0.2,
       "reg_terry_per_game": -0.2
+    },
+    {
+      "player_id": 1642260,
+      "player_name": "Nikola Topi\u0107",
+      "team": "OKC",
+      "games": 9,
+      "playoff_games": 0,
+      "total_terry": -0.7,
+      "reg_games": 9,
+      "reg_total_terry": -0.7,
+      "terry_per_game": -0.1,
+      "reg_terry_per_game": -0.1
     },
     {
       "player_id": 1642959,
@@ -6725,18 +6817,6 @@
       "reg_terry_per_game": 0.3
     },
     {
-      "player_id": 1642367,
-      "player_name": "Jonathan Mogbo",
-      "team": "SAC",
-      "games": 5,
-      "playoff_games": 0,
-      "total_terry": 2.1,
-      "reg_games": 5,
-      "reg_total_terry": 2.1,
-      "terry_per_game": 0.4,
-      "reg_terry_per_game": 0.4
-    },
-    {
       "player_id": 1642856,
       "player_name": "Egor D\u00ebmin",
       "team": "BKN",
@@ -6783,6 +6863,18 @@
       "reg_total_terry": 6.3,
       "terry_per_game": 0.6,
       "reg_terry_per_game": 0.6
+    },
+    {
+      "player_id": 203114,
+      "player_name": "Khris Middleton",
+      "team": "WAS",
+      "games": 22,
+      "playoff_games": 0,
+      "total_terry": 15.4,
+      "reg_games": 22,
+      "reg_total_terry": 15.4,
+      "terry_per_game": 0.7,
+      "reg_terry_per_game": 0.7
     },
     {
       "player_id": 1630579,
@@ -6841,30 +6933,6 @@
       "total_terry": 7.4,
       "reg_games": 8,
       "reg_total_terry": 7.4,
-      "terry_per_game": 0.9,
-      "reg_terry_per_game": 0.9
-    },
-    {
-      "player_id": 203114,
-      "player_name": "Khris Middleton",
-      "team": "WAS",
-      "games": 21,
-      "playoff_games": 0,
-      "total_terry": 18.7,
-      "reg_games": 21,
-      "reg_total_terry": 18.7,
-      "terry_per_game": 0.9,
-      "reg_terry_per_game": 0.9
-    },
-    {
-      "player_id": 1642962,
-      "player_name": "Drake Powell",
-      "team": "BKN",
-      "games": 5,
-      "playoff_games": 0,
-      "total_terry": 4.3,
-      "reg_games": 5,
-      "reg_total_terry": 4.3,
       "terry_per_game": 0.9,
       "reg_terry_per_game": 0.9
     },
@@ -6977,18 +7045,6 @@
       "reg_terry_per_game": 1.4
     },
     {
-      "player_id": 1642860,
-      "player_name": "Will Riley",
-      "team": "WAS",
-      "games": 26,
-      "playoff_games": 0,
-      "total_terry": 36.6,
-      "reg_games": 26,
-      "reg_total_terry": 36.6,
-      "terry_per_game": 1.4,
-      "reg_terry_per_game": 1.4
-    },
-    {
       "player_id": 1642262,
       "player_name": "Cody Williams",
       "team": "MIN",
@@ -6999,6 +7055,42 @@
       "reg_total_terry": 19.2,
       "terry_per_game": 1.4,
       "reg_terry_per_game": 1.4
+    },
+    {
+      "player_id": 1631204,
+      "player_name": "Marcus Sasser",
+      "team": "DAL",
+      "games": 16,
+      "playoff_games": 0,
+      "total_terry": 24.1,
+      "reg_games": 16,
+      "reg_total_terry": 24.1,
+      "terry_per_game": 1.5,
+      "reg_terry_per_game": 1.5
+    },
+    {
+      "player_id": 1630703,
+      "player_name": "Scoot Henderson",
+      "team": "POR",
+      "games": 29,
+      "playoff_games": 0,
+      "total_terry": 45.0,
+      "reg_games": 29,
+      "reg_total_terry": 45.0,
+      "terry_per_game": 1.6,
+      "reg_terry_per_game": 1.6
+    },
+    {
+      "player_id": 1642261,
+      "player_name": "Dalton Knecht",
+      "team": "NYK",
+      "games": 9,
+      "playoff_games": 0,
+      "total_terry": 14.4,
+      "reg_games": 9,
+      "reg_total_terry": 14.4,
+      "terry_per_game": 1.6,
+      "reg_terry_per_game": 1.6
     }
   ],
   "per_game_best": [
@@ -7063,6 +7155,18 @@
       "reg_terry_per_game": 34.4
     },
     {
+      "player_id": 1642843,
+      "player_name": "Cooper Flagg",
+      "team": "DAL",
+      "games": 27,
+      "playoff_games": 0,
+      "total_terry": 818.8,
+      "reg_games": 27,
+      "reg_total_terry": 818.8,
+      "terry_per_game": 30.3,
+      "reg_terry_per_game": 30.3
+    },
+    {
       "player_id": 1631117,
       "player_name": "Walker Kessler",
       "team": "LAL",
@@ -7073,18 +7177,6 @@
       "reg_total_terry": 845.6,
       "terry_per_game": 30.2,
       "reg_terry_per_game": 30.2
-    },
-    {
-      "player_id": 1642843,
-      "player_name": "Cooper Flagg",
-      "team": "DAL",
-      "games": 26,
-      "playoff_games": 0,
-      "total_terry": 781.5,
-      "reg_games": 26,
-      "reg_total_terry": 781.5,
-      "terry_per_game": 30.1,
-      "reg_terry_per_game": 30.1
     },
     {
       "player_id": 201939,
@@ -7135,6 +7227,18 @@
       "reg_terry_per_game": 27.5
     },
     {
+      "player_id": 203076,
+      "player_name": "Anthony Davis",
+      "team": "WAS",
+      "games": 26,
+      "playoff_games": 0,
+      "total_terry": 711.3,
+      "reg_games": 26,
+      "reg_total_terry": 711.3,
+      "terry_per_game": 27.4,
+      "reg_terry_per_game": 27.4
+    },
+    {
       "player_id": 1628369,
       "player_name": "Jayson Tatum",
       "team": "BOS",
@@ -7171,16 +7275,16 @@
       "reg_terry_per_game": 26.6
     },
     {
-      "player_id": 203076,
-      "player_name": "Anthony Davis",
-      "team": "WAS",
-      "games": 25,
+      "player_id": 1641709,
+      "player_name": "Ausar Thompson",
+      "team": "DET",
+      "games": 28,
       "playoff_games": 0,
-      "total_terry": 664.7,
-      "reg_games": 25,
-      "reg_total_terry": 664.7,
-      "terry_per_game": 26.6,
-      "reg_terry_per_game": 26.6
+      "total_terry": 728.5,
+      "reg_games": 28,
+      "reg_total_terry": 728.5,
+      "terry_per_game": 26.0,
+      "reg_terry_per_game": 26.0
     },
     {
       "player_id": 1642844,
@@ -7195,28 +7299,16 @@
       "reg_terry_per_game": 25.4
     },
     {
-      "player_id": 1641709,
-      "player_name": "Ausar Thompson",
-      "team": "DET",
-      "games": 27,
-      "playoff_games": 0,
-      "total_terry": 679.0,
-      "reg_games": 27,
-      "reg_total_terry": 679.0,
-      "terry_per_game": 25.1,
-      "reg_terry_per_game": 25.1
-    },
-    {
       "player_id": 1628392,
       "player_name": "Isaiah Hartenstein",
       "team": "OKC",
-      "games": 26,
+      "games": 27,
       "playoff_games": 0,
-      "total_terry": 648.6,
-      "reg_games": 26,
-      "reg_total_terry": 648.6,
-      "terry_per_game": 24.9,
-      "reg_terry_per_game": 24.9
+      "total_terry": 661.8,
+      "reg_games": 27,
+      "reg_total_terry": 661.8,
+      "terry_per_game": 24.5,
+      "reg_terry_per_game": 24.5
     },
     {
       "player_id": 1642264,
@@ -7315,18 +7407,6 @@
       "reg_terry_per_game": 22.4
     },
     {
-      "player_id": 1628983,
-      "player_name": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "games": 27,
-      "playoff_games": 0,
-      "total_terry": 599.3,
-      "reg_games": 27,
-      "reg_total_terry": 599.3,
-      "terry_per_game": 22.2,
-      "reg_terry_per_game": 22.2
-    },
-    {
       "player_id": 203954,
       "player_name": "Joel Embiid",
       "team": "PHI",
@@ -7385,6 +7465,18 @@
       "reg_total_terry": 578.0,
       "terry_per_game": 21.4,
       "reg_terry_per_game": 21.4
+    },
+    {
+      "player_id": 1628983,
+      "player_name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "games": 28,
+      "playoff_games": 0,
+      "total_terry": 597.6,
+      "reg_games": 28,
+      "reg_total_terry": 597.6,
+      "terry_per_game": 21.3,
+      "reg_terry_per_game": 21.3
     },
     {
       "player_id": 201142,
@@ -7543,6 +7635,18 @@
       "reg_terry_per_game": 19.7
     },
     {
+      "player_id": 1630194,
+      "player_name": "Paul Reed",
+      "team": "DET",
+      "games": 23,
+      "playoff_games": 0,
+      "total_terry": 445.9,
+      "reg_games": 23,
+      "reg_total_terry": 445.9,
+      "terry_per_game": 19.4,
+      "reg_terry_per_game": 19.4
+    },
+    {
       "player_id": 1630559,
       "player_name": "Austin Reaves",
       "team": "LAL",
@@ -7587,18 +7691,6 @@
       "total_terry": 519.7,
       "reg_games": 27,
       "reg_total_terry": 519.7,
-      "terry_per_game": 19.2,
-      "reg_terry_per_game": 19.2
-    },
-    {
-      "player_id": 1630194,
-      "player_name": "Paul Reed",
-      "team": "DET",
-      "games": 22,
-      "playoff_games": 0,
-      "total_terry": 421.5,
-      "reg_games": 22,
-      "reg_total_terry": 421.5,
       "terry_per_game": 19.2,
       "reg_terry_per_game": 19.2
     }
